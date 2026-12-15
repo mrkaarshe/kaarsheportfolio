@@ -5,11 +5,11 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=mrkaarshe" alt="mrkaarshe" /></a> </p>
 
-- 🌱 I'm currently learning **Django, Next.js & Flutter**
+- 🌱 I'm currently learning **Django, & Flutter**
 
 - 👨‍💻 All of my projects are available at [https://engkaarshe.vercel.app/](https://engkaarshe.vercel.app/)
 
-- 💬 Ask me about **MERN stack, Python & Golang**
+- 💬 Ask me about **MERN stack, javascript ,nodjs & Golang**
 
 - 📫 How to reach me **odaykaarshe@gmail.com**
 
