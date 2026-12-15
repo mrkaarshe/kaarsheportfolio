@@ -1,0 +1,17 @@
+node_modules
+.next
+.content-collections
+.git
+.gitignore
+.vercel
+.env
+.env.*
+!.env.example
+Dockerfile
+.dockerignore
+README.md
+LICENSE
+*.tsbuildinfo
+next-env.d.ts
+npm-debug.log*
+pnpm-lock.yaml
